@@ -67,4 +67,4 @@ The last code for IO_Marcros.h is used to make us able to sue the language of Ar
 The goal of this library is to make users easy to call the functions and can switch ports and add more chips or leds easily.
 ***
 #### Demo
-[https://youtube.com/shorts/h2MFDs9L3A8?feature=share](https://youtube.com/shorts/h2MFDs9L3A8?feature=share)
+[https://youtu.be/h2MFDs9L3A8?t=24](https://youtu.be/h2MFDs9L3A8?t=24)
