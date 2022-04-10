@@ -1,13 +1,21 @@
 ***
 # Brief Summary
 The goal of this lab is to set a library to use a fixed kind of Vibration sensor and check if the circuit works well. 
+
 To check if the c code can control the chip, we are going to use a red led to show how it works. 
+
 If we can see led is bright, when we are moving the sensor, then the experiment is success, otherwise, then we are fail. 
+
 For connection, I set led as output and vibration sensor as input. 
+
 I linked them with port 7 and port 4. 
+
 This is a esay experiment seems the sw-18015p is a simple device. 
+
 When Sw-18015P receive the vibration, the foil in side will transform and turn on the power. 
+
 In this situation, the led will turn on, but if it does not receive any vibration, then led will not shine. 
+
 The library is made to make use able to change the port to do checking of status of sensor.
 ***
 ## Materials
